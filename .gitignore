@@ -1,0 +1,26 @@
+# Credenciais e variáveis de ambiente
+.env
+*.pem
+*.key
+
+# Ambiente virtual Python
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Logs
+logs/*.log
+
+# Arquivos temporários
+*.tmp
+*.bak
+# Configurações locais
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

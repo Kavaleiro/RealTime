@@ -1,0 +1,8 @@
+Entendendo o código
+
+    -boto3.client("s3")	Conecta ao S3
+    -boto3.client("sqs")	Conecta ao SQS
+    -json.loads()	Converte JSON em objeto Python
+    -put_object()	Salva arquivo no S3
+    -send_message()	Envia mensagem para fila
+    -lambda_handler()	Função executada pela AWS
