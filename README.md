@@ -22,32 +22,46 @@ A fonte de dados utilizada é a API pública DummyJSON.
 ### Resumo do fluxo em linhas
 API DummyJSON
     ↓
+    
 Amazon EventBridge (agendamento)
     ↓
+    
 **AWS Lambda Produtor** (IAM Role)
     ↓
+    
 Amazon SQS (broker)
     ↓
+    
 **AWS Lambda Consumidor** (IAM Role)
     ↓
+    
 **Amazon S3** — RAW
     ↓
+    
 Evento S3 ObjectCreated:Put
     ↓
+    
 **AWS Lambda Transformador** (IAM Role)
     ↓
+    
 **Amazon S3** — GOLD
     ↓
+    
 Windows Task Scheduler
     ↓
+    
 **Python ETL + Boto3**
     ↓
+    
 Validação de qualidade dos dados
     ↓
+    
 **PostgreSQL**
     ↓
+    
 Streamlit + Plotly
     ↓
+    
 **Dashboard analítico**
 
 ## Tecnologias utilizadas
@@ -108,7 +122,3 @@ Streamlit + Plotly
 API pública: https://dummyjson.com/products
 
 **Observação:** os dados representam snapshots periódicos de um catálogo de produtos. Não representam transações reais de vendas.
-
-## Autor
-
-Projeto desenvolvido para fins de aprendizado e demonstração de competências em Engenharia e Análise de Dados.
